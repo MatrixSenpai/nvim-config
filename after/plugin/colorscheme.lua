@@ -1,1 +1,4 @@
-vim.cmd.colorscheme = 'tokonight-storm'
+require('tokyonight').setup({
+    style = 'moon',
+})
+vim.cmd[[colorscheme tokyonight]]

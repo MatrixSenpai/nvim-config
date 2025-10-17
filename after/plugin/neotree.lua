@@ -1,10 +1,3 @@
-local neotree = require('neo-tree')
-neotree.setup({
-    filesystem = {
-        visible = true,
-        hijack_netrw_behavior = 'open_current'
-    }
-})
+local tree = require('neo-tree.command')
 
-vim.keymap.set('n', '<leader>pv', '<cmd>Neotree current<CR>')
-vim.keymap.set('n', '<leader>pl', '<cmd>Neotree<CR>')
+vim.keymap.set('n', '<leader>pv', function() tree.execute({ action = 'focus', position = 'left', toggle = 'true' }) end, {})

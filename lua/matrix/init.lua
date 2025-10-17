@@ -1,2 +1,2 @@
-require('matrix.remap')
+require('matrix.keybinds')
 require('matrix.settings')
