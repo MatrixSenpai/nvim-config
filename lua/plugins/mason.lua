@@ -5,7 +5,8 @@ return {
         'williamboman/mason-lspconfig',
         'mfussenegger/nvim-dap',
         'rcarriga/nvim-dap-ui',
+        'nvim-neotest/nvim-nio',
         'mfussenegger/nvim-lint',
-        'mhartington/formatter.nvim',
+        'hrsh7th/cmp-nvim-lsp',
     }
 }

@@ -1,0 +1,11 @@
+## Crates @rust
+Toggle window | <leader>ct
+Reload crates | <leader>cr
+
+Show crate versions | <leader>cv
+Show crate features | <leader>cf
+Show crate dependencies | <leader>cd
+
+(N) Update crate | <leader>cu
+(V) Update selected crates | <leader>cu
+Update all crates | <leader>ca

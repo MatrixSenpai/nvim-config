@@ -15,5 +15,8 @@ vim.keymap.set({ 'n', 'v' }, '<C-k>', ':wincmd k<CR>', { silent = true })
 vim.keymap.set({ 'n', 'v' }, '<C-l>', ':wincmd l<CR>', { silent = true })
 
 -- split window
-vim.keymap.set('n', '<leader>sv', ':vs', { silent = true })
-vim.keymap.set('n', '<leader>sh', ':sp', { silent = true })
+vim.keymap.set('n', '<leader>sv', ':vs<CR>', { silent = true, desc = 'Split vertical' })
+vim.keymap.set('n', '<leader>sh', ':sp<CR>', { silent = true, desc = 'Split horizontal' })
+
+-- clear search highlight
+vim.keymap.set('n', '<Esc>', '<Cmd>nohlsearch<CR>')
