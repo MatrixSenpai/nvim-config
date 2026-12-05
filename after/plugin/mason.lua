@@ -8,16 +8,18 @@ vim.lsp.config('*', {
 
 require('mason').setup()
 
+-- servers mason installs everywhere; the npm-based web ones only where node/npm exist
+-- (e.g. the home server has no node, so trying them just spams install errors)
+local servers = { 'biome', 'harper_ls', 'lua_ls' }
+if vim.fn.executable('npm') == 1 then
+    vim.list_extend(servers, { 'css_variables', 'eslint', 'tailwindcss' })
+end
+if vim.fn.executable('cargo') == 1 then
+    table.insert(servers, 'rust_analyzer')
+end
+
 require('mason-lspconfig').setup({
-    ensure_installed = {
-        'biome',
-        'css_variables',
-        'eslint',
-        'harper_ls',
-        'lua_ls',
-        'rust_analyzer',
-        'tailwindcss',
-    },
+    ensure_installed = servers,
     -- rustaceanvim starts rust-analyzer itself; enabling it here too runs two copies
     automatic_enable = {
         exclude = { 'rust_analyzer' },
